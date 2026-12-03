@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Portal upload rules: file upload limits read from official portals"
+type: dataset
+authors:
+  - name: "PixMidas"
+    website: "https://www.pixmidas.com"
+license: CC-BY-4.0
+url: "https://www.pixmidas.com/portal-upload-rules/"
+repository-code: "https://github.com/PixMidas/portal-upload-rules"
+date-released: "2026-11-25"
+version: "2026-12"
+keywords:
+  - file upload limits
+  - government portals
+  - exam application
+  - photo size
+  - open data

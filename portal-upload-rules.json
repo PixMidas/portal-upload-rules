@@ -1746,5 +1746,24 @@
   "source_url": "https://rc.nda.edu.ng/",
   "source_date": "no date printed (portal open from November 2026)",
   "last_verified": "2026-12-22"
+ },
+ {
+  "id": "ng-nis-passport-photo",
+  "country": "Nigeria",
+  "organization": "NIS (Nigeria Immigration Service)",
+  "process": "Passport application, domestic portal",
+  "document": "passport photo",
+  "accepted_formats": "",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 2000,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "600 x 800 pixels (diagram: 35 x 45 mm, head 29 to 34 mm)",
+  "notes": "\"Image size should be less than 2MB.\" \"Image resolution should be 600x800 px.\" \"Must have white background.\" \"Hair should not cover the face or ears.\" No file format is named on the page.",
+  "source_title": "Domestic Passport Application Portal, Test Photo Upload",
+  "source_url": "https://passport.immigration.gov.ng/image-compliance",
+  "source_date": "no date shown",
+  "last_verified": "2026-12-22"
  }
 ]

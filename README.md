@@ -17,13 +17,24 @@ When an application portal rejects a photo or a PDF, the reason is almost always
 | `country`, `organization` | Who sets the rule |
 | `process`, `document` | Which application and which upload (photo, signature, PDF...) |
 | `accepted_formats` | Formats the source names, separated by `; ` (empty if none named) |
-| `limit_type` | `max`, `min`, `range`, `none-stated` (the source names no size) or `no-upload` (paper filing) |
+| `limit_type` | What kind of limit the row has. See the values below |
 | `min_size_kb`, `max_size_kb` | Size limits in KB as written by the source (1 MB is stored as 1000) |
 | `max_files`, `max_total_kb` | Count and combined-size limits, when stated |
 | `dimensions` | Pixel or printed size, when stated |
 | `notes` | The exact wording and any caveat (scope, ambiguity, dead link) |
 | `source_title`, `source_url`, `source_date` | The primary source and the date printed on it |
 | `last_verified` | The date we last read the source |
+
+### Values of `limit_type`
+
+| Value | Meaning |
+|---|---|
+| `max` | The source sets a maximum file size |
+| `min` | The source sets a minimum file size only |
+| `range` | The source sets both a minimum and a maximum |
+| `none-stated` | We read the source and it gives no file size |
+| `no-upload` | No photo file is uploaded: it is captured live or taken in person |
+| `unverified` | We could not confirm a size in the official source, so none is given. Check the source link |
 
 ## Rules for adding a row
 

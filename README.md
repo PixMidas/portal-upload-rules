@@ -4,7 +4,7 @@ File upload limits read from official government, exam and university portals, o
 
 When an application portal rejects a photo or a PDF, the reason is almost always a number: a maximum (or minimum) file size, a format, or a pixel size. Those numbers are scattered across PDF notices, FAQs and user manuals, and blog summaries often get them wrong. This dataset collects the numbers we could read in a primary source, and says plainly when the source states no limit.
 
-- **Rows:** 65 rules, 17 countries, 43 organisations (December 2026)
+- **Rows:** 79 rules, 17 countries, 53 organisations (last rule read 2026-12-22)
 - **Files:** [`portal-upload-rules.csv`](portal-upload-rules.csv) and [`portal-upload-rules.json`](portal-upload-rules.json) (same content)
 - **Browse it as a table:** https://www.pixmidas.com/portal-upload-rules/
 - **Licence:** [CC BY 4.0](LICENSE). Credit "PixMidas, Portal upload rules" and link to https://www.pixmidas.com/portal-upload-rules/

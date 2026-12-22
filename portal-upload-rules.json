@@ -12,11 +12,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "10 MB per file and this format list are stated for the manual-analysis form path (the page does not say they apply to the automatic portal upload). JPG and PNG are not in the accepted list; photos must be converted to PDF",
+  "notes": "10 MB per file and this format list are stated for the manual-analysis form path (the page does not say they apply to the automatic portal upload). JPG and PNG are not mentioned on the page.",
   "source_title": "SP state government: Detran-SP recurso de multa (JARI)",
   "source_url": "https://www.poupatempo.sp.gov.br/carta/D80D8FE0-0B98-43E5-8453-C89F09CB0E84",
   "source_date": "page updated 2026-11-04",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "detran-sp-veiculo",
@@ -35,7 +35,7 @@
   "source_title": "SP state government: Detran-SP vehicle services (Poupatempo)",
   "source_url": "https://servicos.sp.gov.br/fcarta/859FFA63-4EEB-472A-843B-F9595D5AAA32",
   "source_date": "",
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "dpgerj-xxix-foto",
@@ -43,18 +43,18 @@
   "organization": "DPGE-RJ",
   "process": "DPGE-RJ XXIX Concurso",
   "document": "photo",
-  "accepted_formats": "PDF; JPEG; JPG",
-  "limit_type": "max",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 5000,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "foto 3x4; this edital allows 5 MB where other FGV editais allow 1 MB",
+  "notes": "Item 5.2 g defines the 3x4 photo and states no format or size. The PDF/JPEG/JPG and 5 MB rule is in item 5.2 h for \"documentos enviados\" and is not named for the photo. Check the registration system.",
   "source_title": "FGV: DPGE-RJ XXIX Concurso, item 5.2.g; 5.2.h",
   "source_url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-de-concurso-xxix-dpgerj.pdf",
   "source_date": "",
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "enem-2026-atendimento",
@@ -92,7 +92,7 @@
   "source_title": "federal government: Fala.BR (ouvidoria federal)",
   "source_url": "https://www.gov.br/pt-br/servicos/registrar-manifestacao-no-sistema-de-ouvidorias-do-poder-executivo-federal",
   "source_date": "",
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "mercadolivre-imagens",
@@ -100,14 +100,14 @@
   "organization": "Mercado Livre",
   "process": "Mercado Livre listing images",
   "document": "product images",
-  "accepted_formats": "JPG; JPEG; PNG",
-  "limit_type": "max",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 10000,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "recommended 1200x1200 px; minimum 500x500; maximum 1920x1920",
-  "notes": "",
+  "dimensions": "",
+  "notes": "The developer page could not be read on 14 Dec 2026 (client error). Numbers removed. Check the official page.",
   "source_title": "marketplace: Mercado Livre listing images, item developer docs \"Trabalhar com imagens\"",
   "source_url": "https://developers.mercadolivre.com.br/pt_br/trabalhar-com-imagens",
   "source_date": "",
@@ -118,7 +118,7 @@
   "country": "Brazil",
   "organization": "MPES",
   "process": "MPES Edital 01/2026 (retificado 08.04.2026)",
-  "document": "documents",
+  "document": "documents (fee exemption and PcD medical report)",
   "accepted_formats": "PDF; JPEG; JPG",
   "limit_type": "max",
   "min_size_kb": null,
@@ -126,7 +126,7 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "",
+  "notes": "Items 5.3 and 6.3.1 (fee exemption and PcD medical report). The page does not state this as a general registration rule. Not re-read on 14 Dec 2026 (stored copy of 5 Dec).",
   "source_title": "FGV: MPES Edital 01/2026 (retificado 08.04.2026), item 5.3; 6.3.1; 8.1.2; 13.6",
   "source_url": "https://conhecimento.fgv.br/sites/default/files/concursos/mpes-edital-retificado-02-08.04.2026.pdf",
   "source_date": "",
@@ -175,7 +175,7 @@
   "country": "Brazil",
   "organization": "OAB",
   "process": "47º Exame de Ordem (OAB)",
-  "document": "registration documents",
+  "document": "fee-exemption documents",
   "accepted_formats": "PDF; JPEG; JPG",
   "limit_type": "max",
   "min_size_kb": null,
@@ -183,11 +183,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "",
+  "notes": "Item 2.6.2.1.1, in the fee-exemption section; it is not a general registration-documents rule.",
   "source_title": "FGV: 47º Exame de Ordem (OAB), item 2.6.2.1.1",
   "source_url": "https://s.oab.org.br/arquivos/2026/05/3578986c-fb9e-42ed-b68b-9a5131c86c9a.pdf",
   "source_date": "",
-  "last_verified": "2026-09-13"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "oab-47-foto",
@@ -206,7 +206,7 @@
   "source_title": "FGV: 47º Exame de Ordem (OAB), item 2.4.6",
   "source_url": "https://s.oab.org.br/arquivos/2026/05/3578986c-fb9e-42ed-b68b-9a5131c86c9a.pdf",
   "source_date": "",
-  "last_verified": "2026-10-11"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "oab-47-laudo",
@@ -225,7 +225,7 @@
   "source_title": "FGV: 47º Exame de Ordem (OAB), item 2.7.1",
   "source_url": "https://s.oab.org.br/arquivos/2026/05/3578986c-fb9e-42ed-b68b-9a5131c86c9a.pdf",
   "source_date": "",
-  "last_verified": "2026-09-13"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "oab-48-foto",
@@ -244,7 +244,7 @@
   "source_title": "FGV: 48º Exame de Ordem (OAB), item 2.4.6",
   "source_url": "https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf",
   "source_date": "",
-  "last_verified": "2026-10-16"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "pcpe-1-2023-foto",
@@ -253,17 +253,17 @@
   "process": "PC-PE Edital 1/2023",
   "document": "photo",
   "accepted_formats": "",
-  "limit_type": "none-stated",
+  "limit_type": "unverified",
   "min_size_kb": null,
   "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "foto tirada nos 6 meses anteriores à data de publicação do edital; cabeça descoberta e ombros visíveis; formato e tamanho conforme o sistema de inscrição (não constam do edital)",
+  "notes": "Item 6.4.4: individual photo taken in the six months before the edital publication, head uncovered and shoulders visible. Format and size: check the official page (the part of the edital that would state them could not be read in full on 14 Dec 2026).",
   "source_title": "Cebraspe: PC-PE Edital 1/2023, item 6.4.4; 6.4.4.1",
   "source_url": "https://cdn.cebraspe.org.br/concursos/pc_pe_23/arquivos/ED_1_2023_PC_PE_ABERTURA_ATUALIZADO_ED_4.PDF",
   "source_date": "",
-  "last_verified": "2026-10-11"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "tjsc-10-2026-foto",
@@ -282,7 +282,7 @@
   "source_title": "FGV: TJSC Edital 10/2026, item 4.2.1",
   "source_url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado.pdf",
   "source_date": "",
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "fr-campusfrance-usa-docs",
@@ -297,11 +297,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Same page and same caveat as the photo row.",
+  "notes": "Page wording: \"less than 300 kilobytes\"; JPEG is preferred because PDFs are sometimes not legible.",
   "source_title": "Campus France USA FAQ: how do I upload documents in an Etudes en France application",
   "source_url": "https://www.usa.campusfrance.org/faq/how-do-i-upload-documents-in-an-etudes-en-france-application",
   "source_date": "no date on page",
-  "last_verified": "2026-11-16"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "fr-campusfrance-usa-photo",
@@ -316,11 +316,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Limits depend on the Campus France site of each country; other countries state different numbers.",
+  "notes": "Page wording: \"less than 50 kilobytes\". Limits depend on the Campus France site of each country; other countries state different numbers.",
   "source_title": "Campus France USA FAQ: how do I upload documents in an Etudes en France application",
   "source_url": "https://www.usa.campusfrance.org/faq/how-do-i-upload-documents-in-an-etudes-en-france-application",
   "source_date": "no date on page",
-  "last_verified": "2026-11-16"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "fr-id-photo",
@@ -339,7 +339,7 @@
   "source_title": "Service-Public.fr, Photo d'identité (F10619)",
   "source_url": "https://www.service-public.fr/particuliers/vosdroits/F10619",
   "source_date": "page says verified 8 Oct 2026",
-  "last_verified": "2026-11-16"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-sscgl-2026-photo",
@@ -392,11 +392,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "The live account page showed the same figure in 2026. Re-read on 2026-11-25 on daftar-sscasn.bkn.go.id/akun: \"Format JPG/JPEG · Maks. 200 KB\" (page shows no round name or date, only a 2026 footer).",
-  "source_title": "Buku Petunjuk SSCASN versi 1.1, p. 8",
-  "source_url": "https://loker.bkn.go.id/index.php/s/yrMqSmfFjM7TyRN",
+  "notes": "KTP scan, JPG/JPEG, maximum 200 KB (guide section 1.3), read 14 Dec 2026.",
+  "source_title": "Buku Panduan Pendaftaran SSCASN v1.1, section 1.3",
+  "source_url": "https://sscasn.bkn.go.id/assets/dokumen/buku_panduan_pendaftaran_sscasn_v1_1.pdf",
   "source_date": "version 1.1 (2026 round, no printed date)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "id-sscasn-minimum",
@@ -404,18 +404,18 @@
   "organization": "BKN",
   "process": "SSCASN application upload",
   "document": "any uploaded file (minimum size)",
-  "accepted_formats": "PDF; JPEG",
+  "accepted_formats": "",
   "limit_type": "min",
   "min_size_kb": 80,
   "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "The text on p. 26 says a minimum of 80 KB per file; the yellow box on the sample screen on p. 25 says 100 KB. The guide contradicts itself, so check your own upload screen.",
-  "source_title": "Buku Petunjuk SSCASN versi 1.1, pp. 25 to 26",
-  "source_url": "https://loker.bkn.go.id/index.php/s/yrMqSmfFjM7TyRN",
+  "notes": "Guide section 4.9 states a minimum of 80 KB per file (read 14 Dec 2026). Check your own upload screen.",
+  "source_title": "Buku Panduan Pendaftaran SSCASN v1.1, section 4.9",
+  "source_url": "https://sscasn.bkn.go.id/assets/dokumen/buku_panduan_pendaftaran_sscasn_v1_1.pdf",
   "source_date": "version 1.1 (2026 round, no printed date)",
-  "last_verified": "2026-11-16"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "id-sscasn-pdfs",
@@ -423,37 +423,37 @@
   "organization": "BKN",
   "process": "SSCASN application upload (sample screen for one agency)",
   "document": "surat lamaran, ijazah, transkrip nilai",
-  "accepted_formats": "PDF",
-  "limit_type": "max",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 1000,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Same sample screen and same caveat as the photo row.",
+  "notes": "The BKN guide says maximums depend on the document type and are shown per row on the upload screen; the earlier loker.bkn.go.id link refuses automated reading (14 Dec 2026). Numbers removed. Check the official page.",
   "source_title": "Buku Petunjuk SSCASN versi 1.1, p. 25",
   "source_url": "https://loker.bkn.go.id/index.php/s/yrMqSmfFjM7TyRN",
   "source_date": "version 1.1 (2026 round, no printed date)",
-  "last_verified": "2026-11-16"
+  "last_verified": "2026-12-05"
  },
  {
   "id": "id-sscasn-photo",
   "country": "Indonesia",
   "organization": "BKN",
-  "process": "SSCASN application upload (sample screen for one agency)",
-  "document": "pas foto 4x6",
-  "accepted_formats": "JPG",
-  "limit_type": "max",
+  "process": "SSCASN application (CASN 2026 round)",
+  "document": "pas foto",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 500,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Sample upload screen for Kemendagri. The guide says maximums depend on the document type and are shown per row on the upload screen, so this is one round, not a national rule.",
-  "source_title": "Buku Petunjuk SSCASN versi 1.1, p. 25",
-  "source_url": "https://loker.bkn.go.id/index.php/s/yrMqSmfFjM7TyRN",
-  "source_date": "version 1.1 (2026 round, no printed date)",
-  "last_verified": "2026-11-16"
+  "notes": "BKN news of 25 Nov 2026: \"pasfoto tidak lagi menjadi dokumen yang wajib diunggah dalam pendaftaran\". The 2026 application no longer requires a pasfoto upload. The BKN account guide v1.1 still lists \"Pasfoto resmi terbaru\" in the account profile step, with no size. Check your own screen.",
+  "source_title": "BKN news, 25 Nov 2026: Dimulai 27 November, BKN siapkan proses pendaftaran CASN 2026-2027",
+  "source_url": "https://www.bkn.go.id/dimulai-27-november-bkn-siapkan-proses-pendaftaran-casn-2026-2027-yang-lebih-sederhana-mudah-dan-transparan/",
+  "source_date": "25 Nov 2026 (stored copy of 14 Dec 2026)",
+  "last_verified": "2026-12-14"
  },
  {
   "id": "ke-ecitizen-visa-photo",
@@ -472,13 +472,13 @@
   "source_title": "Kenya eCitizen Immigration, photo requirements",
   "source_url": "https://immigration.ecitizen.go.ke/index.php?id=9",
   "source_date": "footer 2016",
-  "last_verified": "2026-11-23"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "ng-jamb-2026-photo",
   "country": "Nigeria",
   "organization": "JAMB",
-  "process": "UTME and Direct Entry registration",
+  "process": "UTME registration (2027 notice)",
   "document": "photograph",
   "accepted_formats": "",
   "limit_type": "no-upload",
@@ -487,11 +487,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Captured live at a CBT centre; \"no scanned or stapled passport photograph is allowed\". White or off-white background. A certificate upload is mentioned with no size or format stated. The source link returned 404 when rechecked on 3 Dec 2026; the figures are as read on 2026-11-23.",
-  "source_title": "2026 UTME Manual for Officials",
-  "source_url": "https://www.jamb.gov.ng/PDFs/2026/2026%20TRAINING%20MANUAL%20%20final.pdf",
-  "source_date": "2026 edition",
-  "last_verified": "2026-11-23"
+  "notes": "The notice says biometrics are captured and the photograph is \"taken physically\" at a JAMB-accredited CBT centre (\"No submission of passport photograph\"). No file size is stated. Check the official JAMB page for the current rule.",
+  "source_title": "JAMB: 2027 UTME registration notice",
+  "source_url": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+  "source_date": "2027 UTME notice (stored copy of 13 Dec 2026)",
+  "last_verified": "2026-12-14"
  },
  {
   "id": "ng-nysc-photo",
@@ -510,7 +510,7 @@
   "source_title": "NYSC portal, pre-registration page",
   "source_url": "https://portal.nysc.org.ng/nysc1/pre-Registration",
   "source_date": "no date on page",
-  "last_verified": "2026-11-23"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "pk-fpsc-photo",
@@ -529,7 +529,7 @@
   "source_title": "Guidelines for Online Application Submission, items 9.v and 43",
   "source_url": "https://cp.fpsc.gov.pk/gr_one/Guidelines_for_Online_Application_Submission_FPSC_updated_09-09-2025.pdf",
   "source_date": "dated 09-09-2025",
-  "last_verified": "2026-11-24"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "pk-ppsc-photo-cnic",
@@ -592,20 +592,39 @@
   "id": "ph-csc-cs100-photo",
   "country": "Philippines",
   "organization": "CSC",
-  "process": "Civil Service exam paper application (CS Form No. 100)",
+  "process": "Civil Service exam application (CS Form No. 100)",
   "document": "ID pictures (printed)",
   "accepted_formats": "",
-  "limit_type": "no-upload",
+  "limit_type": "none-stated",
   "min_size_kb": null,
   "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "4.5 cm x 3.5 cm",
-  "notes": "Paper filing, four printed copies, white background, taken within the last 3 months, face at least 80 percent of the picture. Not an online upload.",
+  "notes": "Four printed copies, white background, taken within the last 3 months, face at least 80 percent of the picture. The form asks for pictures printed on photo paper. File size and format: not stated by CSC. Modes of filing for the 14 March 2027 exam: CSC eServe, CSC OCSEAS or Lingkod Bayani Kiosk, by CSC Regional Office (CSC Examination Announcement No. 07, s. 2026: https://csc.gov.ph/phocadownload/userupload/erpo/announcements/2026/ExamAnn_2026_07_Modes%20of%20Filing%20Apps%20for%2014%20Mar%202027%20CSE-PPT%20orig%20signed.pdf).",
   "source_title": "CS Form No. 100, Annex A2",
   "source_url": "https://csc.gov.ph/phocadownload/userupload/erpo/forms/exam-app-forms/Annex%20A2_CS%20Form%20100_Revised%202023_CSESP_a1_edited_a1.pdf",
   "source_date": "Revised 2023",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-22"
+ },
+ {
+  "id": "ph-csc-cse-ppt-2027-photo",
+  "country": "Philippines",
+  "organization": "CSC",
+  "process": "Civil Service exam, 14 March 2027 CSE-PPT",
+  "document": "ID pictures (printed)",
+  "accepted_formats": "",
+  "limit_type": "none-stated",
+  "min_size_kb": null,
+  "max_size_kb": null,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "4.5 cm x 3.5 cm",
+  "notes": "Four identical printed pictures, colour, white background, taken within 3 months before filing, on good quality photo paper. Hand-held name tag with a handwritten (not computer-generated) signature over the printed full name, about 1 inch below the chin. No eyeglasses, not computer enhanced. File size and format: not stated by CSC. Modes of filing for the 14 March 2027 exam: CSC eServe, CSC OCSEAS or Lingkod Bayani Kiosk, by CSC Regional Office (CSC Examination Announcement No. 07, s. 2026: https://csc.gov.ph/phocadownload/userupload/erpo/announcements/2026/ExamAnn_2026_07_Modes%20of%20Filing%20Apps%20for%2014%20Mar%202027%20CSE-PPT%20orig%20signed.pdf).",
+  "source_title": "CSC Examination Announcement No. 06, s. 2026, section C.2",
+  "source_url": "https://csc.gov.ph/phocadownload/userupload/erpo/announcements/2026/ExamAnn_2026_06_Conduct%20of%2014%20March%202027%20CSE-PPT%20orig%20signed.pdf",
+  "source_date": "approved 21 October 2026",
+  "last_verified": "2026-12-22"
  },
  {
   "id": "ph-csc-eserve-pleadings",
@@ -624,7 +643,7 @@
   "source_title": "CSC eServe User's Manual for Clients, p. 8",
   "source_url": "https://services.csc.gov.ph/misc/files/CSC%20eServe-Users-Manual-for-Clients-Updated-2023.pdf",
   "source_date": "updated 2023 (7 Nov 2023)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "ph-prc-photo",
@@ -632,18 +651,37 @@
   "organization": "PRC",
   "process": "Online applications (LERIS): exam, registration, renewal",
   "document": "ID photo",
-  "accepted_formats": "JPG",
+  "accepted_formats": "",
   "limit_type": "none-stated",
   "min_size_kb": null,
   "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "2x2 (printed size); no pixel dimensions",
-  "notes": "Plain white background, taken no more than 6 months before upload, decent attire with collar. No KB or MB limit in the documents read; the upload screen is behind a login and was not seen.",
+  "dimensions": "2x2; no pixel dimensions",
+  "notes": "Plain white background, taken no more than 6 months before upload, decent attire with collar. No KB or MB limit and no file format on the FAQ page; the upload screen is behind a login and was not seen.",
   "source_title": "PRC online services FAQ and LERIS Online Step by Step Manual",
   "source_url": "https://www.prc.gov.ph/frequently-asked-questions-prc-online-services",
   "source_date": "no revision date shown",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ph-pup-iapply-photo",
+  "country": "Philippines",
+  "organization": "PUP",
+  "process": "PUP iApply online application (PUPCET, First Semester AY 2027-2028)",
+  "document": "2x2 photo with name tag",
+  "accepted_formats": "JPG; JPEG",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 300,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "2 x 2 inch (no pixel size stated)",
+  "notes": "\"2 x 2 inch, colored photo with white background\". \"Taken in the past seven (7) days prior to filing of online application\". \"File size must not be more than 300 kilobytes\", saved as JPEG (.jpg or .jpeg). Also asked for: \"Formal pose with collar and no eyeglasses or any accessories that may cover the facial features\" and a complete, readable name tag at the chest.",
+  "source_title": "PUP iApply, Guidelines for Online Application Photo",
+  "source_url": "https://www.pup.edu.ph/iApply/photoguidelines",
+  "source_date": "no revision date shown",
+  "last_verified": "2026-12-22"
  },
  {
   "id": "uk-passport-photo",
@@ -662,7 +700,7 @@
   "source_title": "UK government: UK passport online application photo",
   "source_url": "https://www.gov.uk/photos-for-passports",
   "source_date": "",
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "us-passport-digital-photo",
@@ -676,12 +714,12 @@
   "max_size_kb": 10000,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "2 x 2 inches (51 x 51 mm); head 1 to 1 3/8 inches",
+  "dimensions": "see the official photo requirements page",
   "notes": "The file has a floor as well as a ceiling.",
   "source_title": "travel.state.gov, Uploading a Digital Photo",
   "source_url": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html",
   "source_date": "no date on page",
-  "last_verified": "2026-09-20"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "us-visa-photo",
@@ -700,7 +738,7 @@
   "source_title": "US government: US visa digital photo",
   "source_url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html",
   "source_date": "",
-  "last_verified": "2026-10-10"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "bd-bpsc-51-photo",
@@ -719,7 +757,7 @@
   "source_title": "BPSC notice no. 80.00.0000.200.46.031.26-248, section 10.0",
   "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/4b70ae19-3f03-409c-8367-8ba77a8f1468.pdf",
   "source_date": "24-09-2026",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "bd-bpsc-51-signature",
@@ -738,7 +776,7 @@
   "source_title": "BPSC notice no. 80.00.0000.200.46.031.26-248, section 11.0",
   "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/4b70ae19-3f03-409c-8367-8ba77a8f1468.pdf",
   "source_date": "24-09-2026",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "br-cebraspe-cdplf-disability-documents",
@@ -757,7 +795,7 @@
   "source_title": "Edital nº 1 - CD/PLF, de 23 de janeiro de 2026, item 5.1.3.10.1",
   "source_url": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/EA9E436B64767041FBBD398FF021C99C2C586A438CAC4805BBE85A1501844230.pdf",
   "source_date": "23-01-2026 (text updated through Edital nº 12 of 29-07-2026)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "br-cebraspe-cacd-disability-documents",
@@ -776,7 +814,7 @@
   "source_title": "Edital nº 1, de 28 de janeiro de 2026 (CACD), item 4.3.3.9.1",
   "source_url": "https://cdn.cebraspe.org.br/concursos/IRBR_26_DIPLOMACIA/arquivos/7FA89C5320E2811FDD1A8276DD6526120704864996EA8C6DED7A6DDB5D0987D7.pdf",
   "source_date": "28-01-2026 (text updated through Edital nº 5 of 20-05-2026)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "br-cebraspe-cacd-photo",
@@ -795,7 +833,7 @@
   "source_title": "Edital nº 1, de 28 de janeiro de 2026 (CACD), items 4.1.7 and 4.1.7.1",
   "source_url": "https://cdn.cebraspe.org.br/concursos/IRBR_26_DIPLOMACIA/arquivos/7FA89C5320E2811FDD1A8276DD6526120704864996EA8C6DED7A6DDB5D0987D7.pdf",
   "source_date": "28-01-2026 (text updated through Edital nº 5 of 20-05-2026)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "br-ufscar-tae-2026-documents",
@@ -814,7 +852,7 @@
   "source_title": "Edital de Abertura nº 001/2026 (UFSCar, técnico-administrativos), items 3.2.4 and 4.10.1",
   "source_url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-ufscar-tae/sistema/arquivos/anexos/EDITAL_DE_ABERTURA_UFSCAR-TAE_CONSOLIDADO.pdf",
   "source_date": "no date in the text read",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "br-sefaz-sp-apofp-2026-photo",
@@ -823,17 +861,36 @@
   "process": "Concurso APOFP SEFAZ/SP 2026, registration photo",
   "document": "photograph",
   "accepted_formats": "",
-  "limit_type": "none-stated",
+  "limit_type": "unverified",
   "min_size_kb": null,
   "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Item 3.4.2: upload of a recent individual photograph with head uncovered and shoulders visible. Item 3.4.2.1: follow the instructions in the registration link, which are not in the edital. No format, size or pixel dimensions in the text read. Only the first part of the edital was read verbatim, so later items (titles, PPI documents) are not listed.",
+  "notes": "The SEFAZ-SP edital could not be read on 14 Dec 2026 (robots.txt unreachable). Numbers removed. Check the official page.",
   "source_title": "Edital nº 01/2026 de abertura de inscrições (APOFP), items 3.4.2 and 3.4.2.1",
   "source_url": "https://portal.fazenda.sp.gov.br/servicos/concursos/Documents/EDITAL%20N%C2%BA%2001-2026%20-%20ABERTURA%20DAS%20INCRI%C3%87%C3%95ES%20APOFP.pdf",
   "source_date": "no date in the text read (registration 05-10-2026 to 03-11-2026)",
   "last_verified": "2026-11-25"
+ },
+ {
+  "id": "br-fgv-seducsp-pefm-2027-photo",
+  "country": "Brazil",
+  "organization": "FGV / SEDUC-SP",
+  "process": "Concurso SEDUC-SP PEFM 2027 (professor), inscrição",
+  "document": "photo (foto 3x4)",
+  "accepted_formats": "JPG; JPEG",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 5000,
+  "max_files": 1,
+  "max_total_kb": null,
+  "dimensions": "3x4 (no pixel size stated)",
+  "notes": "Item 4.6: \"foto 3 x 4 do próprio rosto, em formato JPG ou JPEG, com tamanho máximo de 5 MB\", neutral background, no hat or sunglasses. Inscrições 26 Nov 2026 16h to 15 Feb 2027 16h (Brasília). Isenção/redução documents (item 5.5): PDF, JPG or JPEG, max 5 MB per file. Títulos documents: PDF, JPG or JPEG, max 5 MB per file, A4-printable.",
+  "source_title": "Edital de abertura SEDUC-SP PEFM (retificado 02, 25.11.2026), item 4.6",
+  "source_url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pefm_2027_retificado_02-25.11.2026.pdf",
+  "source_date": "retificado 25 Nov 2026",
+  "last_verified": "2026-12-14"
  },
  {
   "id": "pk-ibp-picture",
@@ -867,11 +924,11 @@
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "Photo, signature and fingerprint are taken in person at the Local de Aspirantes (instructivo p. 10), and the school documents are delivered in person. The instructivo states no file format, size or number of files for any upload. The text of the PDF is scrambled in places and pages 26 to 29 were not read verbatim.",
+  "notes": "Photo, signature and fingerprint are taken in person at a Local de Aspirantes by appointment (instructivo p. 10). The instructivo states no file format, size or number of files for any upload. The PDF text is scrambled in places.",
   "source_title": "Instructivo, Proceso de ingreso a Licenciatura 2026-2027/1",
   "source_url": "https://repositorio.dgae.unam.mx/Licenciatura2026/instructivo_licenciatura2026.pdf",
   "source_date": "2026 (accompanies the 2026 convocatoria)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "co-icfes-foreign-exam-attachments",
@@ -890,7 +947,7 @@
   "source_title": "Manual de Trámites y Servicios a la Ciudadanía del Icfes, section 5 note",
   "source_url": "https://www.icfes.gov.co/wp-content/uploads/2025/03/Manual-Tramites-y-Servicios.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-upsc-photo",
@@ -909,7 +966,7 @@
   "source_title": "UPSC, Instructions for uploading photo and signature",
   "source_url": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-upsc-signature",
@@ -928,7 +985,7 @@
   "source_title": "UPSC, Instructions for uploading photo and signature",
   "source_url": "https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-sbi-sco-2026-photo",
@@ -936,14 +993,14 @@
   "organization": "SBI",
   "process": "Specialist Cadre Officer online application (Trade Finance Officer, 2026)",
   "document": "photograph",
-  "accepted_formats": "JPG; JPEG",
-  "limit_type": "range",
-  "min_size_kb": 20,
-  "max_size_kb": 50,
+  "accepted_formats": "",
+  "limit_type": "unverified",
+  "min_size_kb": null,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "200 x 230 pixels (preferred)",
-  "notes": "Recent passport style colour picture. The advertisement also says the scanned image must not be more than 50 kb. Scan at a minimum of 200 dpi.",
+  "dimensions": "",
+  "notes": "The SBI advertisement PDF could not be read on 14 Dec 2026 (client error). Numbers removed. Check the official page.",
   "source_title": "SBI, Trade Finance Officer advertisement CRPD/SCO/2026-27/05, Section H (How to upload documents)",
   "source_url": "https://sbi.bank.in/documents/77530/57941334/13052026_ADV_CRPD_SC0_2026_27_05.pdf/7b1c920a-4aec-dc05-46ed-c1ff1397ee95?t=1778655133881",
   "source_date": "13.05.2026",
@@ -955,14 +1012,14 @@
   "organization": "SBI",
   "process": "Specialist Cadre Officer online application (Trade Finance Officer, 2026)",
   "document": "signature",
-  "accepted_formats": "JPG; JPEG",
-  "limit_type": "range",
-  "min_size_kb": 10,
-  "max_size_kb": 20,
+  "accepted_formats": "",
+  "limit_type": "unverified",
+  "min_size_kb": null,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "140 x 60 pixels (preferred)",
-  "notes": "Sign on white paper with a black ink pen. Signature in capital letters is not accepted. The advertisement also says the scanned image must not be more than 20 kb.",
+  "dimensions": "",
+  "notes": "The SBI advertisement PDF could not be read on 14 Dec 2026 (client error). Numbers removed. Check the official page.",
   "source_title": "SBI, Trade Finance Officer advertisement CRPD/SCO/2026-27/05, Section H (How to upload documents)",
   "source_url": "https://sbi.bank.in/documents/77530/57941334/13052026_ADV_CRPD_SC0_2026_27_05.pdf/7b1c920a-4aec-dc05-46ed-c1ff1397ee95?t=1778655133881",
   "source_date": "13.05.2026",
@@ -974,14 +1031,14 @@
   "organization": "SBI",
   "process": "Specialist Cadre Officer online application (Trade Finance Officer, 2026)",
   "document": "documents",
-  "accepted_formats": "PDF",
-  "limit_type": "max",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 500,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
-  "dimensions": "A4 page size",
-  "notes": "The same section also lists JPG or JPEG, PDF, DOC or DOCX in the upload steps, so its format wording is not consistent. If the size or format is wrong, the portal shows an error message.",
+  "dimensions": "",
+  "notes": "The SBI advertisement PDF could not be read on 14 Dec 2026 (client error). Numbers removed. Check the official page.",
   "source_title": "SBI, Trade Finance Officer advertisement CRPD/SCO/2026-27/05, Section H (How to upload documents)",
   "source_url": "https://sbi.bank.in/documents/77530/57941334/13052026_ADV_CRPD_SC0_2026_27_05.pdf/7b1c920a-4aec-dc05-46ed-c1ff1397ee95?t=1778655133881",
   "source_date": "13.05.2026",
@@ -1042,7 +1099,7 @@
   "source_title": "NBE, Image Upload Instructions (file name says FMGE June24)",
   "source_url": "https://nbe.edu.in/IB/Image%20Upload%20Instructions%20FMGE%20June24.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-nbe-fmge-signature",
@@ -1061,7 +1118,7 @@
   "source_title": "NBE, Image Upload Instructions (file name says FMGE June24)",
   "source_url": "https://nbe.edu.in/IB/Image%20Upload%20Instructions%20FMGE%20June24.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-nbe-fmge-thumb-impression",
@@ -1080,7 +1137,7 @@
   "source_title": "NBE, Image Upload Instructions (file name says FMGE June24)",
   "source_url": "https://nbe.edu.in/IB/Image%20Upload%20Instructions%20FMGE%20June24.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "lk-slmc-photograph",
@@ -1107,18 +1164,18 @@
   "organization": "Fundação Vunesp (Prefeitura de Sorocaba, Concurso Público nº 01/2026)",
   "process": "Médicos and Técnico de Enfermagem: documents sent with the application",
   "document": "supporting documents (fee exemption, laudo médico, social name, jury, voluntary service)",
-  "accepted_formats": "PDF; PNG; JPG; JPEG",
-  "limit_type": "max",
+  "accepted_formats": "",
+  "limit_type": "unverified",
   "min_size_kb": null,
-  "max_size_kb": 500,
+  "max_size_kb": null,
   "max_files": null,
   "max_total_kb": null,
   "dimensions": "",
-  "notes": "\"Tamanho de até 500 KB\" (per document in items 2.10.3 and 2.14.4), also items 2.11.4, 3.2 and 4.1.1. Only the first part of the edital was read word for word, so a photo rule in the rest of the text is not ruled out. Item 2.8 says no identity document copy is to be sent unless the edital says so. The source link returned 404 when rechecked on 3 Dec 2026; the figures are as read on 2026-11-25.",
-  "source_title": "Fundação VUNESP: Edital de Abertura de Inscrições, Concurso Público nº 01/2026 (Prefeitura de Sorocaba)",
-  "source_url": "https://sorocaba.sp.gov.br/anexos/SEAD%2FConcursos/%2F02%20-%20EM%20ANDAMENTO%2F03.%20Concurso%20P%FAblico%20n%BA%2001-2026%20-%20M%E9dicos_T%E9cnico%20de%20Enfermagem/01.%20Edital%20de%20Abertura%20de%20Inscri%E7%F5es_Sa%FAde.pdf",
-  "source_date": "no issue date printed; registration 26/02/2026 to 01/04/2026",
-  "last_verified": "2026-11-25"
+  "notes": "The city PDF could not be read on 14 Dec 2026 (robots.txt unreachable). Numbers removed. Check the official page.",
+  "source_title": "Fundação VUNESP: Edital de Abertura de Inscrições, Concurso Público nº 01/2026 (Prefeitura de Sorocaba), as published in the Jornal do Município nº 3895",
+  "source_url": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2026/02/noticias.sorocaba.sp.gov.br-3895-13-de-fevereiro-de-2026-concurso-publico-n-01_2026-edital-de-abertura-de-inscricoes-saude.pdf",
+  "source_date": "Jornal do Município nº 3895, 13 Feb 2026; registration 26/02/2026 to 01/04/2026",
+  "last_verified": "2026-12-03"
  },
  {
   "id": "in-eoi-paris-photo",
@@ -1175,7 +1232,7 @@
   "source_title": "Sharjah DHR: Job seeker registration details, Third Step",
   "source_url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers/registration-(1)/registration-details",
   "source_date": "no date printed (footer 2024)",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "sa-moh-e-employment-cv",
@@ -1194,7 +1251,7 @@
   "source_title": "Saudi Ministry of Health: E-Employment user guide, section 2 Create Account",
   "source_url": "https://www.moh.gov.sa/en/eServices/cards/Documents/E-Employment-EN.pdf",
   "source_date": "no date printed",
-  "last_verified": "2026-11-25"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-iitg-gate-2026-photo",
@@ -1213,7 +1270,7 @@
   "source_title": "GATE 2026 (IIT Guwahati), Photograph and Signature",
   "source_url": "https://gate2026.iitg.ac.in/photograph-and-signature.html",
   "source_date": "no date printed (page header: GATE 2026)",
-  "last_verified": "2026-11-26"
+  "last_verified": "2026-12-14"
  },
  {
   "id": "in-iitg-gate-2026-signature",
@@ -1232,6 +1289,215 @@
   "source_title": "GATE 2026 (IIT Guwahati), Photograph and Signature",
   "source_url": "https://gate2026.iitg.ac.in/photograph-and-signature.html",
   "source_date": "no date printed (page header: GATE 2026)",
-  "last_verified": "2026-11-26"
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "in-nta-neet-ug-2026-photo",
+  "country": "India",
+  "organization": "NTA (National Testing Agency)",
+  "process": "NEET (UG) 2026 online application",
+  "document": "photograph",
+  "accepted_formats": "JPG; JPEG",
+  "limit_type": "range",
+  "min_size_kb": 10,
+  "max_size_kb": 200,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "no pixel or cm size stated (passport size)",
+  "notes": "Wording is \"between 10 kb to 200 kb\" (p. 16). Colour or black and white, \"80% face (without mask) visible including ears against white background\"; 80% of the image should be the face. Taken after 1 January 2026 (p. 14). No Polaroid or computer-generated photos; spectacles only if worn regularly (p. 17). A live photo is also taken in the form and matched against the Aadhaar photo.",
+  "source_title": "NTA, Information Bulletin NEET (UG)-2026, pages 14 to 17",
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
+  "source_date": "no date printed (form open 8 Feb to 8 Mar 2026)",
+  "last_verified": "2026-12-09"
+ },
+ {
+  "id": "in-nta-neet-ug-2026-signature",
+  "country": "India",
+  "organization": "NTA (National Testing Agency)",
+  "process": "NEET (UG) 2026 online application",
+  "document": "signature",
+  "accepted_formats": "JPG; JPEG",
+  "limit_type": "range",
+  "min_size_kb": 10,
+  "max_size_kb": 100,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "Wording is \"between 10 kb to 100 kb\" (p. 16). The bulletin says the photo, signature and impressions cannot be corrected after submission.",
+  "source_title": "NTA, Information Bulletin NEET (UG)-2026, pages 14 to 17",
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
+  "source_date": "no date printed (form open 8 Feb to 8 Mar 2026)",
+  "last_verified": "2026-12-09"
+ },
+ {
+  "id": "in-nta-neet-ug-2026-finger-thumb-impressions",
+  "country": "India",
+  "organization": "NTA (National Testing Agency)",
+  "process": "NEET (UG) 2026 online application",
+  "document": "finger and thumb impressions",
+  "accepted_formats": "JPG; JPEG",
+  "limit_type": "range",
+  "min_size_kb": 50,
+  "max_size_kb": 200,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "The bulletin contradicts itself: \"between 10 kb to 200 kb\" in the upload list (p. 16), \"File size must be between 50 kb to 300 kb\" (p. 17). The row records 50 to 200 KB, the range that satisfies both. Left and right hand; unclear impressions are rejected.",
+  "source_title": "NTA, Information Bulletin NEET (UG)-2026, pages 14 to 17",
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
+  "source_date": "no date printed (form open 8 Feb to 8 Mar 2026)",
+  "last_verified": "2026-12-09"
+ },
+ {
+  "id": "in-nta-neet-ug-2026-certificates",
+  "country": "India",
+  "organization": "NTA (National Testing Agency)",
+  "process": "NEET (UG) 2026 online application",
+  "document": "certificates (category, Class X, address proof, PwD and others)",
+  "accepted_formats": "PDF",
+  "limit_type": "range",
+  "min_size_kb": 50,
+  "max_size_kb": 300,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "Each item reads \"in pdf format between 50 kb to 300 kb\" (p. 16). Identity proof, needed only without Aadhaar or DigiLocker verification, is JPG/JPEG with two conflicting ranges on the same page (10 to 200 KB and 50 to 300 KB).",
+  "source_title": "NTA, Information Bulletin NEET (UG)-2026, pages 14 to 17",
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
+  "source_date": "no date printed (form open 8 Feb to 8 Mar 2026)",
+  "last_verified": "2026-12-09"
+ },
+ {
+  "id": "ng-afued-2026-27-postutme-photo",
+  "country": "Nigeria",
+  "organization": "AFUED (Adeyemi Federal University of Education)",
+  "process": "2026/2027 Post-UTME screening, Degree and Direct Entry",
+  "document": "passport photograph",
+  "accepted_formats": "JPEG",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 50,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "\"Upload clear passport photograph without eye glasses or veil and not more than 50kb which must be JPEG.\" No pixel size or background stated. Deadline on the page: 30 September 2026.",
+  "source_title": "AFUED news: 2026/2027 Post-UTME screening",
+  "source_url": "https://afued.edu.ng/view_news.php?id=62",
+  "source_date": "2026/2027 admission (page dated 14 Jul)",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-fuhsi-2026-27-postutme-photo",
+  "country": "Nigeria",
+  "organization": "FUHSI",
+  "process": "2026/2027 Post-UTME screening, registration",
+  "document": "passport photograph",
+  "accepted_formats": "",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 100,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "A passport photograph \"which should not be more than 100 Kilobyte (Kb) in size\". \"You cannot change the uploaded passport photograph throughout your stay in the University.\" No format, pixel size or background stated.",
+  "source_title": "FUHSI portal, Apply page",
+  "source_url": "https://portal.fuhsi.edu.ng/apply/",
+  "source_date": "2026/2027 session",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-oaustech-2026-27-postutme-photo",
+  "country": "Nigeria",
+  "organization": "OAUSTECH",
+  "process": "2026/2027 Post-UTME screening, registration",
+  "document": "passport photograph",
+  "accepted_formats": "",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 100,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "Same wording as FUHSI: \"should not be more than 100 Kilobyte (Kb) in size\"; the photo cannot be changed throughout your stay. No format, pixel size or background stated.",
+  "source_title": "OAUSTECH UG EduPortal, Apply page",
+  "source_url": "https://portal.oaustech.edu.ng/apply/",
+  "source_date": "2026/2027 session",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-oau-id-card-photo",
+  "country": "Nigeria",
+  "organization": "OAU (Obafemi Awolowo University)",
+  "process": "ePortal picture upload for the identity card",
+  "document": "passport photograph",
+  "accepted_formats": "JPEG",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 50,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "360 x 400 pixels (page also says 10cm X 11cm)",
+  "notes": "\"size must be less than 50KB\"; coloured, black and white not accepted; \"light Skye Blue background\" (spelling as on the page); should not be labelled.",
+  "source_title": "OAU ePortal, Upload Picture",
+  "source_url": "https://eportal.oauife.edu.ng/oaupicload.php",
+  "source_date": "no date on page (footer 2006 - 2026)",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-unn-portal-photo",
+  "country": "Nigeria",
+  "organization": "UNN (University of Nigeria, Nsukka)",
+  "process": "Student portal, mostly for new students",
+  "document": "passport photograph",
+  "accepted_formats": "",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 40,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "\"Scan a real passport photograph that is not more than 40kb and upload it.\" No format, pixel size or background stated.",
+  "source_title": "UNN: How to upload correct size of passport (mostly for new students)",
+  "source_url": "https://www.unn.edu.ng/how-to-upload-currect-size-of-passport-mostly-for-new-students/",
+  "source_date": "no date on page",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-lautech-2023-24-parttime-photo",
+  "country": "Nigeria",
+  "organization": "LAUTECH",
+  "process": "Part-time degree programmes application, 2023/2024",
+  "document": "passport photograph",
+  "accepted_formats": "JPEG",
+  "limit_type": "max",
+  "min_size_kb": null,
+  "max_size_kb": 20,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "Scanned passport photograph \"must not be more than 20kb\", \"must be in JPEG (i.e. jpg)\", \"white background showing ears, no cap and no glasses\". Older session; may have changed.",
+  "source_title": "LAUTECH advertisement, part-time degree programmes 2023/2024",
+  "source_url": "https://apply.lautech.edu.ng/en/public/Advertisement/77e55a990-91d2-43f2-92f5-308d6f4976d3.pdf",
+  "source_date": "2023/2024 session",
+  "last_verified": "2026-12-14"
+ },
+ {
+  "id": "ng-fumhsk-2026-27-postutme-photo",
+  "country": "Nigeria",
+  "organization": "FUMHSK (Federal University of Medical and Health Sciences, Kwale)",
+  "process": "2026/2027 Post-UTME (news post on the university site)",
+  "document": "passport photograph",
+  "accepted_formats": "JPG; PNG",
+  "limit_type": "min",
+  "min_size_kb": 500,
+  "max_size_kb": null,
+  "max_files": null,
+  "max_total_kb": null,
+  "dimensions": "",
+  "notes": "\"upload a recent passport photograph with a red background (minimum 500KB in JPG or PNG format)\". A minimum, not a maximum, and unusual; the portal itself was not read. Window closed 7 August 2026.",
+  "source_title": "FUMHSK news: 2026/2027 Post-UTME admissions portal opens",
+  "source_url": "https://fumhsk.edu.ng/fumhsk-kwale-opens-2026-2027-post-utme-admissions-portal/",
+  "source_date": "2026/2027 session",
+  "last_verified": "2026-12-14"
  }
 ]

@@ -1,0 +1,50 @@
+name: Sync with the live dataset
+
+# Copies the CSV and JSON from pixmidas.com, byte for byte, and commits only
+# when they changed. Run by hand after each dataset release; the schedule is
+# the safety net.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency: sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, check and update
+        run: |
+          base=https://www.pixmidas.com/data/portal-upload-rules-2026-11
+          curl -fsS --retry 3 "$base.csv" -o portal-upload-rules.csv
+          curl -fsS --retry 3 "$base.json" -o portal-upload-rules.json
+          python3 - <<'PY'
+          import csv, io, json, re
+          raw = open('portal-upload-rules.csv', 'rb').read()
+          assert raw.startswith(b'\xef\xbb\xbf'), 'CSV lost its UTF-8 BOM'
+          rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'), newline='')))
+          data = json.load(open('portal-upload-rules.json', encoding='utf-8'))
+          assert data and [r['id'] for r in rows] == [r['id'] for r in data], 'CSV and JSON do not match'
+          countries = len({r['country'] for r in data})
+          orgs = len({r['organization'] for r in data})
+          read = max(r['last_verified'] for r in data)
+          line = f'- **Rows:** {len(data)} rules, {countries} countries, {orgs} organisations (last rule read {read})'
+          text = open('README.md', encoding='utf-8').read()
+          text, n = re.subn(r'(?m)^- \*\*Rows:\*\*.*$', line, text)
+          assert n == 1, 'Rows line not found in README.md'
+          open('README.md', 'w', encoding='utf-8').write(text)
+          open('/tmp/message', 'w').write(f'Sync with the live dataset: {len(data)} rules, {countries} countries')
+          PY
+          sha256sum portal-upload-rules.csv portal-upload-rules.json
+      - name: Commit if something changed
+        run: |
+          if git diff --quiet; then echo "Already in sync"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "$(cat /tmp/message)"
+          git push
